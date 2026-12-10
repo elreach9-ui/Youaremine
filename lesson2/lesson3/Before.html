@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+     h1::before{
+        content: "😋";
+     }
+     h1::after{
+        content: "😒";
+     }
+      h2::first-letter{
+
+        color: rgb(255, 7, 7);
+      }
+    h2::selection{
+        background-color: blue;
+    }
+    input::placeholder{
+        color: blueviolet;
+    }
+    .box{
+        width: 1000opx;
+        height: 100vh;
+        background-color: rgb(3, 3, 6);
+        animation: boxAnimate 1s ease-in-out infinite;
+    }
+    @keyframes boxAnimate{
+        
+     0%{
+        background-color: black;
+     }
+     25%{
+        background-color: white green;
+     }
+     50%{
+        background-color:  yellow;
+     }
+     75%{
+        background-color: red ; 
+        
+     }
+     
+    }
+    
+    button{
+        width: 100px;
+        height: 100px;
+        background-color: brown;
+        transition: all 0.5s ease-in-out;
+    }
+</style>
+<body>
+    <h1> Welcome  </h1>
+    <h2> Lorem, ipsum dolor.</h2>
+    <input type="text" placeholder="Enter your  name">
+    <div class="box">  </div>
+    <button> Click me </button>
+
+    
+</body>
+</html>

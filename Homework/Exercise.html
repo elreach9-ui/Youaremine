@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: #172033;
+        }
+
+        /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 5%;
+            border-bottom: 1px solid #ddd;
+        }
+
+        nav h2 {
+            color: #172033;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #444;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            color: blue;
+        }
+
+        .contact {
+            background-color: #5145ee;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+        }
+
+        /* Main Section */
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px 5%;
+        }
+
+        .left {
+            width: 55%;
+        }
+
+        .status {
+            color: blue;
+            background-color: #eeeeff;
+            padding: 12px 20px;
+            border-radius: 30px;
+        }
+
+        h1 {
+            font-size: 65px;
+            margin-top: 35px;
+        }
+
+        h1 span {
+            color: #5145ee;
+        }
+
+        h3 {
+            font-size: 25px;
+            margin-top: 15px;
+            font-weight: normal;
+        }
+
+        p {
+            color: #666;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 18px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            background-color: #5145ee;
+            color: white;
+        }
+
+        .btn2 {
+            background-color: white;
+            color: #222;
+            border: 1px solid #ccc;
+            margin-left: 15px;
+        }
+
+        /* Profile Image */
+        .right {
+            width: 40%;
+            text-align: center;
+        }
+
+        .right img {
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            border: 8px solid #5145ee;
+            object-fit: cover;
+            box-shadow: 0 0 35px #6495ed;
+        }
+
+        /* Mobile */
+        @media screen and (max-width: 768px) {
+            nav {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .left, .right {
+                width: 100%;
+            }
+
+            h1 {
+                font-size: 40px;
+            }
+
+            .right {
+                margin-top: 50px;
+            }
+
+            .right img {
+                width: 250px;
+                height: 250px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+
+        <h2>Phanith.</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <a href="#contact" class="contact">Contact Me</a>
+
+    </nav>
+
+
+    <!-- Home Section -->
+    <div class="container" id="home">
+
+        <div class="left">
+
+            <span class="status">● Available for work</span>
+
+            <h1>
+                Hi, I'm <span>El Reach</span>
+            </h1>
+
+            <h3>Junior Developer</h3>
+
+            <p>
+                Passionate Junior Developer specializing in
+                modern frontend and robust backend solutions.
+                Skilled in building responsive web applications
+                with clean code and a great user experience.
+            </p>
+
+            <a href="#projects" class="btn">
+                View Projects →
+            </a>
+
+            <a href="#contact" class="btn btn2">
+                Contact Me
+            </a>
+
+        </div>
+
+
+        <!-- Profile Image -->
+        <div class="right">
+
+            <img src="photo_2026-10-22_14-26-02.jpg" alt="My Profile">
+
+        </div>
+
+    </div>
+
+</body>
+</html>

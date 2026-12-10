@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+       
+    }
+    .container{
+        width: 500px;
+        height: 700px;
+        background-color: rgb(254, 254, 254);
+        margin: 50px auto;
+        padding: 60px 200px;
+        /* background-image: url(https://i.pinimg.com/736x/a1/4f/4a/a14f4a27ab63c540268d98fa9549aa61.jpg) ; */
+        background-repeat: no-repeat ;
+        background-size: cover ;
+        color: rgb(136, 235, 36);
+    }
+    form{
+        width: 350px ;
+        height: 600px;
+        backdrop-filter: blur(50px);
+        border-radius: 10px;
+        padding: 20px;
+
+
+     }
+
+    
+
+</style>
+<body>
+       <div class="container">
+        <h3 class="headText" style=">Login Form</h3>
+        <form>
+            <div class="gui">
+                <label>Username</label>
+                <input type="text" id="user" placeholder="Enter your username">
+            </div>
+            <div class="gui">
+                <label>Password</label>
+                <input type="password" id="number" placeholder="Enter your password">
+            </div>
+            <div class="span" style="text-align: center; padding: 8px 0; font-weight: 700">
+                <span id="results"></span>
+            </div>
+            <div class="btn">
+                <button type="submit" onclick="userlogin()">Login</button>
+            </div>
+        </form>
+    </div>
+    
+</body>
+</html>
